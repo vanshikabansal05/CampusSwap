@@ -1,0 +1,162 @@
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(180deg, #fff, var(--soft));
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 48px 56px;
+}
+
+.hero-left {
+  width: 560px;
+}
+
+.hero h1 {
+  font-size: 52px;
+  line-height: 1.15;
+  font-weight: 800;
+}
+
+.hero h1 span {
+  color: var(--primary);
+  display: block;
+}
+
+.hero p {
+  font-size: 18px;
+  margin: 18px 0 24px;
+  line-height: 1.5;
+  color: #334155;
+}
+
+.search-bar {
+  display: flex;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 6px;
+  box-shadow: 0 4px 16px rgba(79, 70, 229, 0.08);
+}
+
+.search-bar input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 10px 12px;
+}
+
+.badges {
+  display: flex;
+  gap: 26px;
+  margin-top: 22px;
+  color: var(--muted);
+  font-weight: 500;
+  font-size: 13px;
+}
+
+/* Illustration */
+.hero-art {
+  position: relative;
+  width: 380px;
+  height: 330px;
+}
+
+.phone {
+  position: absolute;
+  left: 80px;
+  top: 0;
+  width: 220px;
+  height: 330px;
+  background: #fff;
+  border: 8px solid #3730a3;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(55, 48, 163, 0.25);
+}
+
+.phone-top {
+  background: repeating-linear-gradient(90deg, #fff 0 20px, #c7d2fe 20px 40px);
+  text-align: center;
+  font-weight: 700;
+  padding: 10px 0;
+  font-size: 13px;
+}
+
+.phone-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding: 16px;
+}
+
+.tile {
+  height: 70px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+}
+
+.t-orange {
+  background: #fb923c;
+}
+
+.t-blue {
+  background: #60a5fa;
+}
+
+.t-light {
+  background: #dbeafe;
+}
+
+.t-green {
+  background: #bbf7d0;
+}
+
+.t-sale {
+  background: var(--primary);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.person {
+  position: absolute;
+  bottom: 0;
+  font-size: 90px;
+}
+
+.person.l {
+  left: 0;
+}
+
+.person.r {
+  right: 0;
+}
+
+/* Categories */
+.cat-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+}
+
+.cat-card {
+  background: var(--soft);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 28px 0;
+  text-align: center;
+  font-weight: 600;
+}
+
+.cat-card:hover {
+  box-shadow: 0 8px 20px rgba(79, 70, 229, 0.15);
+}
+
+.cat-card div {
+  font-size: 34px;
+  margin-bottom: 10px;
+}
